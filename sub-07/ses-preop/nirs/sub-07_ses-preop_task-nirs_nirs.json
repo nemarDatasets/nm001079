@@ -1,0 +1,11 @@
+{
+  "TaskName": "nirs",
+  "SamplingFrequency": 25.0,
+  "NIRSChannelCount": 64,
+  "NIRSSourceOptodeCount": 4,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 1529.12,
+  "RecordingType": "continuous",
+  "Manufacturer": "Massachusetts General Hospital",
+  "ManufacturersModelName": "NINscan"
+}
