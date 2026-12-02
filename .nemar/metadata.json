@@ -1,9 +1,38 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cerebrovascular Dynamics in LVAD Patients (Dataverse doi:10.7910/DVN/6NJD1E)",
+  "description": "Derivative BIDS conversion of a Harvard Dataverse release on cerebral hemodynamics in end-stage heart failure patients receiving a left ventricular assist device (LVAD). Sixteen patients underwent preoperative continuous-wave fNIRS with the NINscan device, and fourteen also had a 1-month postoperative session. The data are stored as SNIRF with source (SRC) and background (BKG) counts, 64 channels (4 dual-wavelength sources x 8 detectors) and 25 Hz sampling, with device event codes kept verbatim.",
+  "methods_description": "Continuous-wave fNIRS recorded with the Massachusetts General Hospital NINscan wearable device using time-division multiplexed sources (780/830 nm) and 8 detectors at 25 Hz. Raw device counts were converted to SNIRF without processing, with background readings stored as auxiliary channels so that demodulated intensity (SRC - BKG) can be recovered.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
-    "Julia Scarpa": {}
+    "Julia Scarpa": {
+      "orcid": "0009-0005-1279-6290"
+    }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "left ventricular assist device"
+    },
+    {
+      "term": "cerebral hemodynamics"
+    },
+    {
+      "term": "Heart Failure",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006333"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/6NJD1E",
@@ -29,16 +58,18 @@
       "identifier": "https://nemar.org/dataset/nm001079",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.bja.2025.08.045",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "Cerebrovascular Dynamics in LVAD Patients (Dataverse doi:10.7910/DVN/6NJD1E)",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "1.18 GB (32 files)"
   ],
@@ -48,31 +79,5 @@
     ".snirf",
     ".tsv"
   ],
-  "description": "A BIDS derivative conversion of a Harvard Dataverse release on cerebral hemodynamics in end-stage heart failure patients receiving a left ventricular assist device (LVAD). It contains continuous-wave fNIRS recordings from a NINscan device, with sixteen patients recorded preoperatively and fourteen again one month after surgery. Amplitudes are stored as device counts with paired background readings, in SNIRF format, alongside device event codes and participant age and sex.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NINscan device using time-division multiplexing at a 25 Hz scan cycle (10 subframes at a 250 Hz tick). Eight source drives forming four co-located dual-wavelength (780/830 nm) source positions were read by 8 detectors, giving 64 channels. Each source reading is paired with a background reading taken with all sources off. Recordings were made preoperatively and one month after LVAD implantation.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "left ventricular assist device"
-    },
-    {
-      "term": "Heart Failure",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006333"
-    },
-    {
-      "term": "cerebral hemodynamics"
-    },
-    {
-      "term": "Cerebrovascular Circulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D002560"
-    }
-  ],
-  "source_hash": "dc88019ff3be0d21ba0c7284fe2874d9fb792681971f7b3f46f4f90c31ca3e73"
+  "source_hash": "5e1dd28c39e72fea555070a243b2427dbe090c6def74e79d1abe794078e9ae05"
 }
