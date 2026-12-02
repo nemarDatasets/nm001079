@@ -8,6 +8,7 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.7910/DVN/6NJD1E",
+    "https://doi.org/10.1016/j.bja.2025.08.045",
     "https://doi.org/10.1152/japplphysiol.00297.2017",
     "https://doi.org/10.1117/1.3615248"
   ],
@@ -27,5 +28,10 @@
       "Name": "nemar-digestion agent converter (convert_dataverse6njd1e.py)",
       "Description": "Format conversion to SNIRF/BIDS: CW amplitude = SRC<k> device counts copied unchanged, paired BKG<k> background counts stored as SNIRF aux channels BKG_S<pos>_D<det>_<wavelength> (demodulated intensity = SRC - BKG; no filtering, scaling or other processing); 4 source positions = co-located drive pairs (0,1),(2,3),(4,5),(6,7) x 8 detectors x 780/830 nm per doi:10.1152/japplphysiol.00297.2017 as cited by the Dataverse description; wavelength order (even drive = 830 nm, odd = 780 nm) is inferred from cardiac optical-density amplitudes in the data (median odd/even ratio 0.87 over 347 channel pairs) and is NOT stated in the release: confirm with the authors before hemoglobin conversion. Event onsets are device counters/250 s kept as verbatim letter codes A/B/C/D. Optode positions are not stated (n/a)."
     }
+  ],
+  "Version": "1.0.1",
+  "DatasetVersion": "1.0.1",
+  "EthicsApprovals": [
+    "Weill Cornell Medicine Institutional Review Board (WCM IRB 24-03027250), as reported in Scarpa et al. (2025), Br J Anaesth, doi:10.1016/j.bja.2025.08.045 (PMC12662590)."
   ]
 }
