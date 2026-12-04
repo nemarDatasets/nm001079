@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebrovascular Dynamics in LVAD Patients",
-  "description": "A BIDS derivative fNIRS dataset of cerebral hemodynamics in 16 end-stage heart failure patients receiving a left ventricular assist device (LVAD), recorded with the NINscan continuous-wave device before surgery and at 1 month postoperatively. It is a signal-identical SNIRF conversion of a Harvard Dataverse release. Raw source and background amplitudes are retained so that demodulated intensity can be recovered. The dataset covers 31 recordings across 64 channels at 25 Hz.",
-  "methods_description": "Continuous-wave fNIRS was recorded with the NINscan device using time-division multiplexed sources. Four dual-wavelength (780/830 nm) source positions and 8 detectors were sampled at 25 Hz. Source-on (SRC) readings are stored as amplitudes and all-sources-off (BKG) readings are stored as auxiliary channels. Event codes A-D were kept verbatim from the device event files.",
+  "description": "A derivative BIDS conversion of a Harvard Dataverse release of continuous-wave fNIRS recordings from 16 end-stage heart failure patients receiving a left ventricular assist device (LVAD). Patients were scanned with a NINscan device before surgery and, for 14 of them, one month after. Recordings are stored as SNIRF with 64 channels (4 dual-wavelength sources by 8 detectors) at 25 Hz, and the signal values are unchanged from the source. Background readings are kept as auxiliary channels so that demodulated intensity can be recovered.",
+  "methods_description": "Recordings used a Massachusetts General Hospital NINscan time-division multiplexed continuous-wave fNIRS device. Each 25 Hz scan cycle has 10 subframes at a 250 Hz tick, with source-on (SRC) and all-sources-off (BKG) readings on 8 detectors for 780/830 nm drives. Sessions were preoperative and 1-month postoperative. The conversion to SNIRF/BIDS copied SRC counts unchanged, stored BKG counts as auxiliary channels, and kept event codes verbatim.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,9 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006333"
     },
     {
-      "term": "Cerebrovascular Circulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D002560"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -82,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8cd7360a3d0f8baa2846002f147bf69301890d7da351634462f5c3b4c0d4ac69"
+  "source_hash": "3ea3f02d8e4ad6d42449f4e0f0f214386c563a080742fb5ab8ecc14f348a6ef7"
 }
