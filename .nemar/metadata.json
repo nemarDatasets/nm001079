@@ -2,12 +2,14 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebrovascular Dynamics in LVAD Patients",
-  "description": "A BIDS derivative conversion of a Harvard Dataverse release on cerebral hemodynamics in end-stage heart failure patients receiving a left ventricular assist device (LVAD). It contains continuous-wave fNIRS recordings from a NINscan device, with sixteen patients recorded preoperatively and fourteen again one month after surgery. Amplitudes are stored as device counts with paired background readings, in SNIRF format, alongside device event codes and participant age and sex.",
-  "methods_description": "Continuous-wave fNIRS recorded with the Massachusetts General Hospital NINscan wearable device using time-division multiplexed sources (780/830 nm) and 8 detectors at 25 Hz. Raw device counts were converted to SNIRF without processing, with background readings stored as auxiliary channels so that demodulated intensity (SRC - BKG) can be recovered.",
+  "description": "A BIDS derivative fNIRS dataset of cerebral hemodynamics in 16 end-stage heart failure patients receiving a left ventricular assist device (LVAD), recorded with the NINscan continuous-wave device before surgery and at 1 month postoperatively. It is a signal-identical SNIRF conversion of a Harvard Dataverse release. Raw source and background amplitudes are retained so that demodulated intensity can be recovered. The dataset covers 31 recordings across 64 channels at 25 Hz.",
+  "methods_description": "Continuous-wave fNIRS was recorded with the NINscan device using time-division multiplexed sources. Four dual-wavelength (780/830 nm) source positions and 8 detectors were sampled at 25 Hz. Source-on (SRC) readings are stored as amplitudes and all-sources-off (BKG) readings are stored as auxiliary channels. Event codes A-D were kept verbatim from the device event files.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
-    "Julia Scarpa": {}
+    "Julia Scarpa": {
+      "orcid": "0009-0005-1279-6290"
+    }
   },
   "keywords": [
     {
@@ -20,12 +22,12 @@
       "term": "left ventricular assist device"
     },
     {
+      "term": "cerebral hemodynamics"
+    },
+    {
       "term": "Heart Failure",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006333"
-    },
-    {
-      "term": "cerebral hemodynamics"
     },
     {
       "term": "Cerebrovascular Circulation",
@@ -58,6 +60,11 @@
       "identifier": "https://nemar.org/dataset/nm001079",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.bja.2025.08.045",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -72,7 +79,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "5e1dd28c39e72fea555070a243b2427dbe090c6def74e79d1abe794078e9ae05"
+  "source_hash": "8cd7360a3d0f8baa2846002f147bf69301890d7da351634462f5c3b4c0d4ac69"
 }
