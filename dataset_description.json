@@ -33,5 +33,6 @@
   "DatasetVersion": "1.0.2",
   "EthicsApprovals": [
     "Weill Cornell Medicine Institutional Review Board (WCM IRB 24-03027250), as reported in Scarpa et al. (2025), Br J Anaesth, doi:10.1016/j.bja.2025.08.045 (PMC12662590)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001079"
 }
