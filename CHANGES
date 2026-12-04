@@ -1,3 +1,8 @@
+1.0.2 2026-12-04
+  - generated factual overview section from dataset metadata.
+  - generated factual conversion section from dataset metadata.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-02
   - Added verified EthicsApprovals (WCM IRB 24-03027250) and associated publication DOI (doi:10.1016/j.bja.2025.08.045, PMC12662590).
   - Enrichment: README citation section.

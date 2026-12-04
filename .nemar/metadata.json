@@ -1,15 +1,13 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Cerebrovascular Dynamics in LVAD Patients (Dataverse doi:10.7910/DVN/6NJD1E)",
-  "description": "Derivative BIDS conversion of a Harvard Dataverse release on cerebral hemodynamics in end-stage heart failure patients receiving a left ventricular assist device (LVAD). Sixteen patients underwent preoperative continuous-wave fNIRS with the NINscan device, and fourteen also had a 1-month postoperative session. The data are stored as SNIRF with source (SRC) and background (BKG) counts, 64 channels (4 dual-wavelength sources x 8 detectors) and 25 Hz sampling, with device event codes kept verbatim.",
+  "title": "Cerebrovascular Dynamics in LVAD Patients",
+  "description": "A BIDS derivative conversion of a Harvard Dataverse release on cerebral hemodynamics in end-stage heart failure patients receiving a left ventricular assist device (LVAD). It contains continuous-wave fNIRS recordings from a NINscan device, with sixteen patients recorded preoperatively and fourteen again one month after surgery. Amplitudes are stored as device counts with paired background readings, in SNIRF format, alongside device event codes and participant age and sex.",
   "methods_description": "Continuous-wave fNIRS recorded with the Massachusetts General Hospital NINscan wearable device using time-division multiplexed sources (780/830 nm) and 8 detectors at 25 Hz. Raw device counts were converted to SNIRF without processing, with background readings stored as auxiliary channels so that demodulated intensity (SRC - BKG) can be recovered.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
-    "Julia Scarpa": {
-      "orcid": "0009-0005-1279-6290"
-    }
+    "Julia Scarpa": {}
   },
   "keywords": [
     {
@@ -22,15 +20,17 @@
       "term": "left ventricular assist device"
     },
     {
-      "term": "cerebral hemodynamics"
-    },
-    {
       "term": "Heart Failure",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006333"
     },
     {
-      "term": "SNIRF"
+      "term": "cerebral hemodynamics"
+    },
+    {
+      "term": "Cerebrovascular Circulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002560"
     }
   ],
   "related_identifiers": [
@@ -58,11 +58,6 @@
       "identifier": "https://nemar.org/dataset/nm001079",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1016/j.bja.2025.08.045",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
