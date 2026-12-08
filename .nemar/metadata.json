@@ -6,6 +6,22 @@
   "methods_description": "Continuous-wave fNIRS was recorded with the MGH NINscan device at 25 Hz using time-division multiplexed source drives. Eight drives form four co-located dual-wavelength (780/830 nm) source positions read by 8 detectors, giving 64 channels. Each drive contributes a source-on (SRC) and an all-sources-off background (BKG) reading. SRC is stored as the CW amplitude and BKG as auxiliary channels. Sessions were preoperative and 1-month postoperative.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "1.2 GB (32 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "3ea3f02d8e4ad6d42449f4e0f0f214386c563a080742fb5ab8ecc14f348a6ef7",
   "authors": {
     "Julia Scarpa": {
       "orcid": "0009-0005-1279-6290"
@@ -66,21 +82,5 @@
       "identifier_type": "DOI",
       "relation_type": "References"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "sizes": [
-    "1.18 GB (32 files)"
-  ],
-  "formats": [
-    ".json",
-    ".md",
-    ".snirf",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "3ea3f02d8e4ad6d42449f4e0f0f214386c563a080742fb5ab8ecc14f348a6ef7"
+  ]
 }
