@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cerebrovascular Dynamics in LVAD Patients",
-  "description": "A derivative BIDS conversion of a Harvard Dataverse release of continuous-wave fNIRS recordings from 16 end-stage heart failure patients receiving a left ventricular assist device (LVAD). Patients were scanned with a NINscan device before surgery and, for 14 of them, one month after. Recordings are stored as SNIRF with 64 channels (4 dual-wavelength sources by 8 detectors) at 25 Hz, and the signal values are unchanged from the source. Background readings are kept as auxiliary channels so that demodulated intensity can be recovered.",
-  "methods_description": "Recordings used a Massachusetts General Hospital NINscan time-division multiplexed continuous-wave fNIRS device. Each 25 Hz scan cycle has 10 subframes at a 250 Hz tick, with source-on (SRC) and all-sources-off (BKG) readings on 8 detectors for 780/830 nm drives. Sessions were preoperative and 1-month postoperative. The conversion to SNIRF/BIDS copied SRC counts unchanged, stored BKG counts as auxiliary channels, and kept event codes verbatim.",
+  "description": "A BIDS derivative fNIRS dataset of cerebral hemodynamics in end-stage heart failure patients receiving a left ventricular assist device (LVAD). Sixteen patients were recorded preoperatively with a continuous-wave NINscan system, and fourteen were recorded again one month after surgery. It is a signal-identical SNIRF conversion of the Harvard Dataverse release and includes raw source and background amplitudes in device counts.",
+  "methods_description": "Continuous-wave fNIRS was recorded with the MGH NINscan device at 25 Hz using time-division multiplexed source drives. Eight drives form four co-located dual-wavelength (780/830 nm) source positions read by 8 detectors, giving 64 channels. Each drive contributes a source-on (SRC) and an all-sources-off background (BKG) reading. SRC is stored as the CW amplitude and BKG as auxiliary channels. Sessions were preoperative and 1-month postoperative.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,15 +22,17 @@
       "term": "left ventricular assist device"
     },
     {
-      "term": "cerebral hemodynamics"
-    },
-    {
       "term": "Heart Failure",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006333"
     },
     {
-      "term": "SNIRF"
+      "term": "cerebral hemodynamics"
+    },
+    {
+      "term": "Cerebrovascular Circulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002560"
     }
   ],
   "related_identifiers": [
